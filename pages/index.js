@@ -5,7 +5,6 @@ function Home() {
   return <div>Home
 
     <button onClick={() => setCount(count + 1)}>Increment</button>
-    <p>Count: {count}</p>
   </div>;
 }
 
