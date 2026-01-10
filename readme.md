@@ -1,10 +1,11 @@
-anotações do curso do deschamps 
+anotações do curso do deschamps
 
-- o que é um serviço web? 
-protocolos http - https - ftp - smtp 
-http -> tcp -> ip 
+- o que é um serviço web?
+  protocolos http - https - ftp - smtp
+  http -> tcp -> ip
 
 #####
+
 gituhb commands
 
 git log - listar os commits do repositório.
@@ -16,7 +17,5 @@ git commit -m "mensagem" - atalho para fazer novos commits.
 git push - empurrar alterações locais para o origin.
 git push --force - empurrar de forma forçada alterações locais para o origin.
 git push -f - a forma comprimida do comando anterior.
-
-
 
 ######
